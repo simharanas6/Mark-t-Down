@@ -1,0 +1,21 @@
+# Mark't Down — Python Extraction Engines
+# Install into a Python 3.11+ virtual environment alongside the Node/Express + Vite server in package.json.
+
+# 1. Webpage Extraction (web_adapter)
+crawl4ai>=0.9.0
+beautifulsoup4>=4.12.0
+html2text>=2024.2.26
+httpx>=0.27.0
+
+# 2. PDF & Scanned Document OCR (pdf_ocr_adapter)
+marker-pdf>=1.0.0
+pymupdf>=1.24.0
+pymupdf4llm>=0.0.17
+pytesseract>=0.3.13
+pillow>=10.4.0
+
+# 3. Video & Social Metadata / Captions (video_adapter)
+yt-dlp>=2025.1.0
+
+# 4. Captionless Audio Transcription Fallback (whisper_fallback)
+faster-whisper>=1.1.0

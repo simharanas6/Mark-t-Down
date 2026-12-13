@@ -1,0 +1,8 @@
+{
+  "name": "Mark't Down",
+  "description": "All-in-one content extraction workbench converting websites, video platforms, PDFs, and scanned documents into clean contextual Markdown with unified image enumeration and ZIP packaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
